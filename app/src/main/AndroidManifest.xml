@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+    <application
+        android:name=".FbV1App"
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:requestLegacyExternalStorage="true"
+        android:icon="@drawable/ic_fbv1_logo"
+        android:label="FB V1"
+        android:supportsRtl="true"
+        android:theme="@style/FbV1Theme"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.rafi.fbv1.main"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".BrowserActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".BrowserSlot1Activity" android:exported="false" android:process=":slot1" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot1" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot2Activity" android:exported="false" android:process=":slot2" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot2" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot3Activity" android:exported="false" android:process=":slot3" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot3" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot4Activity" android:exported="false" android:process=":slot4" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot4" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot5Activity" android:exported="false" android:process=":slot5" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot5" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot6Activity" android:exported="false" android:process=":slot6" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot6" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot7Activity" android:exported="false" android:process=":slot7" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot7" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot8Activity" android:exported="false" android:process=":slot8" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot8" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot9Activity" android:exported="false" android:process=":slot9" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot9" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BrowserSlot10Activity" android:exported="false" android:process=":slot10" android:launchMode="singleTask" android:taskAffinity="com.rafi.fbv1.slot10" android:autoRemoveFromRecents="false" android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>

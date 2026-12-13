@@ -1,0 +1,69 @@
+{
+  "sites": [
+    {
+      "title": "📘 Facebook Mobile",
+      "sub": "m.facebook.com",
+      "url": "https://m.facebook.com/"
+    },
+    {
+      "title": "🖥️ Facebook Desktop",
+      "sub": "www.facebook.com",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "title": "⚡ FB Lite (mbasic)",
+      "sub": "mbasic.facebook.com — আল্ট্রা ফাস্ট",
+      "url": "https://mbasic.facebook.com/"
+    },
+    {
+      "title": "🎬 Facebook Reels",
+      "sub": "রিলস ফিড ও ভাইরাল ভিডিও",
+      "url": "https://www.facebook.com/reel/"
+    },
+    {
+      "title": "📊 Meta Business Suite",
+      "sub": "বাল্ক ভিডিও আপলোড ও শিডিউল",
+      "url": "https://business.facebook.com/"
+    },
+    {
+      "title": "📄 Create New FB Page",
+      "sub": "নতুন ফেসবুক পেইজ খোলো",
+      "url": "https://www.facebook.com/pages/creation/"
+    },
+    {
+      "title": "📝 FB New Account (Reg)",
+      "sub": "m.facebook.com/reg/",
+      "url": "https://m.facebook.com/reg/"
+    },
+    {
+      "title": "⚙️ FB Settings & 2FA",
+      "sub": "পাসওয়ার্ড, 2FA ও ভাষা সেটিং",
+      "url": "https://m.facebook.com/settings/"
+    },
+    {
+      "title": "👥 Facebook Groups",
+      "sub": "গ্রুপ শেয়ার ও সিডিং",
+      "url": "https://m.facebook.com/groups/"
+    },
+    {
+      "title": "🔍 PixelScan Audit",
+      "sub": "মাস্কিং ও বট স্কোর চেক",
+      "url": "https://pixelscan.net/"
+    },
+    {
+      "title": "🛡️ BrowserScan Test",
+      "sub": "ফিঙ্গারপ্রিন্ট ও WebRTC চেক",
+      "url": "https://www.browserscan.net/"
+    },
+    {
+      "title": "🌍 Whoer IP Check",
+      "sub": "আইপি ও DNS অ্যানোনিমিটি",
+      "url": "https://whoer.net/"
+    },
+    {
+      "title": "📧 Mail.tm TempMail",
+      "sub": "ডিসপোজেবল ইমেইল",
+      "url": "https://mail.tm/"
+    }
+  ]
+}

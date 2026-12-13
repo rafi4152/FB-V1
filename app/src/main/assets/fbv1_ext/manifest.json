@@ -1,0 +1,37 @@
+{
+  "manifest_version": 2,
+  "name": "FB V1 Core Bridge",
+  "version": "1.1.0",
+  "description": "Reliable HttpOnly Cookie Engine, Auto-UID Extractor, Via Tools & FB Automator for GeckoView 153",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fbv1@rafi.local"
+    }
+  },
+  "permissions": [
+    "cookies",
+    "tabs",
+    "activeTab",
+    "storage",
+    "nativeMessaging",
+    "nativeMessagingFromContent",
+    "geckoViewAddons",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

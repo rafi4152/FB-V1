@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B1220">
+    <LinearLayout android:id="@+id/rootMain" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#0B1220">
+        <LinearLayout android:id="@+id/topBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="12dp" android:paddingRight="10dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:background="#111C33">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📘 FB V1 Pro" android:textColor="#F8FAFC" android:textSize="18sp" android:textStyle="bold" android:includeFontPadding="false" />
+                <TextView android:id="@+id/tvSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GeckoView 153 • Active Slots: 0/10" android:textColor="#60A5FA" android:textSize="11sp" android:layout_marginTop="2dp" android:includeFontPadding="false" />
+            </LinearLayout>
+            <Button android:id="@+id/btnTopSlots" android:layout_width="wrap_content" android:layout_height="36dp" android:minWidth="0dp" android:minHeight="0dp" android:paddingLeft="10dp" android:paddingRight="10dp" android:text="Slots" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12sp" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_green" />
+            <Button android:id="@+id/btnTopSelect" android:layout_width="wrap_content" android:layout_height="36dp" android:minWidth="0dp" android:minHeight="0dp" android:paddingLeft="10dp" android:paddingRight="10dp" android:text="Bulk" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12sp" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_dark" />
+            <Button android:id="@+id/btnTopTrash" android:layout_width="38dp" android:layout_height="36dp" android:minWidth="0dp" android:minHeight="0dp" android:text="🗑️" android:textSize="14sp" android:includeFontPadding="false" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_dark" />
+            <Button android:id="@+id/btnTopSettings" android:layout_width="38dp" android:layout_height="36dp" android:minWidth="0dp" android:minHeight="0dp" android:text="⚙️" android:textSize="15sp" android:includeFontPadding="false" android:background="@drawable/bg_btn_fb" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/viewProfiles" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:paddingLeft="10dp" android:paddingRight="10dp" android:paddingTop="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                <LinearLayout android:id="@+id/boxTotal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:padding="7dp" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_dark">
+                    <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#F8FAFC" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total" android:textColor="#94A3B8" android:textSize="11sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxRunning" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:padding="7dp" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_dark">
+                    <TextView android:id="@+id/tvRunning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#38BDF8" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Running" android:textColor="#94A3B8" android:textSize="11sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxLive" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:padding="7dp" android:layout_marginRight="5dp" android:background="@drawable/bg_btn_dark">
+                    <TextView android:id="@+id/tvLive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#34D399" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Live" android:textColor="#94A3B8" android:textSize="11sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxBanned" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:padding="7dp" android:background="@drawable/bg_btn_dark">
+                    <TextView android:id="@+id/tvBanned" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FB7185" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Suspended" android:textColor="#94A3B8" android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                <EditText android:id="@+id/etSearch" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:hint="🔍 নাম, UID বা নোট দিয়ে খুঁজুন..." android:textColor="#F8FAFC" android:textColorHint="#94A3B8" android:textSize="13sp" android:singleLine="true" android:paddingLeft="12dp" android:paddingRight="10dp" android:background="@drawable/bg_input" />
+                <Button android:id="@+id/btnNewProfile" android:layout_width="wrap_content" android:layout_height="40dp" android:minWidth="0dp" android:minHeight="0dp" android:paddingLeft="14dp" android:paddingRight="14dp" android:layout_marginLeft="6dp" android:text="+ New" android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold" android:includeFontPadding="false" android:background="@drawable/bg_btn_fb" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                <HorizontalScrollView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:scrollbars="none">
+                    <LinearLayout android:id="@+id/folderStrip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+                </HorizontalScrollView>
+                <Button android:id="@+id/btnFolderMenu" android:layout_width="wrap_content" android:layout_height="34dp" android:minWidth="0dp" android:minHeight="0dp" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_marginLeft="6dp" android:text="📁 Edit" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12sp" android:includeFontPadding="false" android:background="@drawable/bg_btn_dark" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/bulkBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:visibility="gone" android:padding="6dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_btn_dark">
+                <TextView android:id="@+id/tvBulkCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Selected: 0" android:textColor="#FDE68A" android:textSize="12sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <Button android:id="@+id/btnBulkAll" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:minWidth="0dp" android:minHeight="0dp" android:text="All" android:textAllCaps="false" android:textColor="#FFF" android:textSize="11.5sp" android:includeFontPadding="false" android:layout_marginRight="4dp" android:background="@drawable/bg_btn_fb" />
+                <Button android:id="@+id/btnBulkEdit" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.2" android:minWidth="0dp" android:minHeight="0dp" android:text="Edit" android:textAllCaps="false" android:textColor="#111827" android:textSize="11.5sp" android:textStyle="bold" android:includeFontPadding="false" android:layout_marginRight="4dp" android:background="@drawable/bg_btn_gold" />
+                <Button android:id="@+id/btnBulkImport" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.2" android:minWidth="0dp" android:minHeight="0dp" android:text="Import" android:textAllCaps="false" android:textColor="#FFF" android:textSize="11.5sp" android:includeFontPadding="false" android:layout_marginRight="4dp" android:background="@drawable/bg_btn_green" />
+                <Button android:id="@+id/btnBulkCheck" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1.2" android:minWidth="0dp" android:minHeight="0dp" android:text="Check" android:textAllCaps="false" android:textColor="#FFF" android:textSize="11.5sp" android:includeFontPadding="false" android:background="@drawable/bg_btn_fb" />
+            </LinearLayout>
+
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipe" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvProfiles" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="12dp" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        </LinearLayout>
+
+        <ScrollView android:id="@+id/viewHub" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone" android:padding="12dp">
+            <LinearLayout android:id="@+id/hubContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </ScrollView>
+
+        <LinearLayout android:id="@+id/bottomBar" android:layout_width="match_parent" android:layout_height="52dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="8dp" android:paddingRight="8dp" android:background="#111C33">
+            <Button android:id="@+id/navProfiles" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:minHeight="0dp" android:text="📘 Profiles" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12.5sp" android:textStyle="bold" android:includeFontPadding="false" android:layout_marginRight="6dp" android:background="@drawable/bg_btn_fb" />
+            <Button android:id="@+id/navScripts" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:minHeight="0dp" android:text="⚡ Scripts" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12.5sp" android:textStyle="bold" android:includeFontPadding="false" android:layout_marginRight="6dp" android:background="@drawable/bg_btn_dark" />
+            <Button android:id="@+id/navHub" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:minHeight="0dp" android:text="🛠️ Hub" android:textAllCaps="false" android:textColor="#FFF" android:textSize="12.5sp" android:textStyle="bold" android:includeFontPadding="false" android:background="@drawable/bg_btn_dark" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@+id/edgeGlowMain" android:layout_width="match_parent" android:layout_height="match_parent" android:clickable="false" android:focusable="false" />
+</FrameLayout>
